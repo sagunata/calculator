@@ -1,0 +1,9 @@
+.git
+bin
+**/node_modules
+**/dist
+**/coverage
+backend/coverage.out
+backend/coverage.html
+**/*.log
+**/*.exe

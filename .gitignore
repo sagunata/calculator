@@ -1,0 +1,7 @@
+frontend/node_modules/
+frontend/dist/
+bin/
+coverage/
+backend/coverage.out
+backend/coverage.html
+*.log
